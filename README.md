@@ -6,7 +6,7 @@
 
 ### Hi, I'm `@koko65456` 👋
 
-**Application & Systems Developer** building fast, local-first, cross-platform software across **Linux / Windows / macOS Desktop**, **Web**, and **Android**.
+**Full-Stack & Cross-Platform Software Developer** building modern applications for **Android**, **iOS**, **Websites**, **Windows**, **macOS**, and **Linux**.
 
 [![WaveLink Website](https://img.shields.io/badge/🌐_WaveLink_Download_Page-7C3AED?style=for-the-badge)](https://koko65456.github.io/WaveLink/)
 [![Latest Release](https://img.shields.io/github/v/release/koko65456/WaveLink?style=for-the-badge&color=8B5CF6&label=Latest%20Release)](https://github.com/koko65456/WaveLink/releases/latest)
@@ -16,54 +16,58 @@
 
 ---
 
+## 💻 What I Build
+
+| Platform | Focus & Capabilities |
+| :--- | :--- |
+| 📱 **Android & iOS Apps** | Native & cross-platform mobile apps with clean modern UI, real-time audio/media, and seamless UX across phones and tablets |
+| 🌐 **Websites & Web Apps** | Fast, responsive websites, real-time WebSocket & Web Audio web apps, modern React / TypeScript / Tailwind CSS interfaces |
+| 🪟 **Windows Applications** | Native 64-bit desktop software (`.exe` / `.msi`) with Rust, Tauri 2, WASAPI audio, and system tray integration |
+| 🍎 **macOS Applications** | Native Apple Silicon (M1–M4) & Intel `.dmg` applications with CoreAudio and optimized native performance |
+| 🐧 **Linux Applications** | Native PipeWire & desktop software packaged for all distributions (`.AppImage`, `.deb`, `.rpm`, portable `.tar.gz`) |
+
+---
+
 ## 🚀 Featured Project
 
 ### 🎵 [WaveLink](https://github.com/koko65456/WaveLink) — *Your Sound. Everywhere.*
 
-> **Scan a QR code to stream computer audio directly to any Android or iPhone browser over local Wi-Fi — zero phone app needed, zero cloud servers, and zero manual IP entry.**
+> **Scan a QR code to stream end-to-end encrypted computer audio directly to any Android or iPhone — zero phone app needed, zero cloud servers, and Phone-Only Mode that automatically mutes laptop speakers.**
 
-| Platform | Audio Stack & Mode | Direct Download |
+| Platform | Stack & Mode | Direct Download |
 | :--- | :--- | :--- |
-| **Any Phone (Android & iPhone)** | **Zero App Needed — Scan Desktop QR Code** | [🌐 How It Works](https://koko65456.github.io/WaveLink/#howto) |
-| **Windows 10 & 11 (x64)** | Rust • Tauri 2 • Native WASAPI Loopback + QR Bridge | [📥 Download EXE / MSI](https://koko65456.github.io/WaveLink/#card-windows) |
-| **macOS (M1–M4 & Intel)** | Rust • Tauri 2 • CoreAudio + Static `libopus` + QR Bridge | [📥 Download DMG](https://koko65456.github.io/WaveLink/#card-macos) |
-| **All Linux Distros (x64)** | Rust • Tauri 2 • Native PipeWire + Virtual Mic + QR Bridge | [📥 AppImage / DEB / RPM / tar.gz](https://koko65456.github.io/WaveLink/#card-linux) |
-| **Optional Android Pro App** | Kotlin • Jetpack Compose • Opus • Phone Mic → PC | [📥 Optional APK](https://koko65456.github.io/WaveLink/#card-android) |
-
-**Highlights:**
-- 📱 **Instant QR Phone Listening (Primary):** Embedded LAN WebSocket audio receiver with offline SVG QR code, 128-bit session tokens, 6-digit backup access code, and live Chrome/Safari playback on Android & iOS.
-- 🔒 **End-to-End LAN Security:** Cryptographic QR tokens & per-IP rate limiting for Web Mode; ephemeral `X25519` ECDH, `Ed25519` signatures, `HKDF-SHA256`, and `ChaCha20-Poly1305` AEAD for the Pro Android app.
-- 🎚️ **Full Audio Control:** System Audio or Desktop Mic switching, real-time latency presets, native PipeWire Virtual Microphone on Linux, and live measured diagnostics.
+| **Any Phone (Android & iPhone)** | **Zero App Needed — Scan Desktop QR Code** (`ChaCha20-Poly1305` E2EE) | [🌐 How It Works](https://koko65456.github.io/WaveLink/#howto) |
+| **Windows 10 & 11 (x64)** | Rust • Tauri 2 • Native WASAPI Loopback + E2EE QR Bridge | [📥 Download EXE / MSI](https://koko65456.github.io/WaveLink/#card-windows) |
+| **macOS (M1–M4 & Intel)** | Rust • Tauri 2 • CoreAudio + Static `libopus` + E2EE QR Bridge | [📥 Download DMG](https://koko65456.github.io/WaveLink/#card-macos) |
+| **All Linux Distros (x64)** | Rust • Tauri 2 • Native PipeWire Virtual Speaker & Virtual Mic | [📥 AppImage / DEB / RPM / tar.gz](https://koko65456.github.io/WaveLink/#card-linux) |
+| **Optional Android Pro App** | Kotlin • Jetpack Compose • Opus • Phone Mic → PC & Background | [📥 Optional APK](https://koko65456.github.io/WaveLink/#card-android) |
 
 👉 **[Open the Official WaveLink Download Site](https://koko65456.github.io/WaveLink/)**
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Platforms & Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-161624?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
+  <img src="https://img.shields.io/badge/iOS-161624?style=for-the-badge&logo=apple&logoColor=white" alt="iOS" />
+  <img src="https://img.shields.io/badge/Web-161624?style=for-the-badge&logo=googlechrome&logoColor=4285F4" alt="Web" />
+  <img src="https://img.shields.io/badge/Windows-161624?style=for-the-badge&logo=windows&logoColor=0078D6" alt="Windows" />
+  <img src="https://img.shields.io/badge/macOS-161624?style=for-the-badge&logo=macos&logoColor=E4E4E7" alt="macOS" />
+  <img src="https://img.shields.io/badge/Linux-161624?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-161624?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Kotlin-161624?style=for-the-badge&logo=kotlin&logoColor=A78BFA" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Swift-161624?style=for-the-badge&logo=swift&logoColor=F05138" alt="Swift" />
   <img src="https://img.shields.io/badge/TypeScript-161624?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-161624?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Tauri_2-161624?style=for-the-badge&logo=tauri&logoColor=24C8DB" alt="Tauri 2" />
   <img src="https://img.shields.io/badge/React-161624?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-161624?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Android-161624?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
-  <img src="https://img.shields.io/badge/Linux-161624?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-161624?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Tauri_2-161624?style=for-the-badge&logo=tauri&logoColor=24C8DB" alt="Tauri 2" />
   <img src="https://img.shields.io/badge/GitHub_Actions-161624?style=for-the-badge&logo=githubactions&logoColor=8B5CF6" alt="GitHub Actions" />
 </p>
-
----
-
-## 🎯 Focus Areas
-
-| Area | Technologies & Craft |
-| :--- | :--- |
-| 🖥️ **Cross-Platform Desktop** | Rust, Tauri 2, Native Audio Backends (PipeWire, WASAPI, CoreAudio), Automated Multi-OS CI/CD |
-| 🌐 **Real-Time Web & Audio** | Embedded LAN HTTP/WebSocket Audio Streaming, Web Audio API, React, TypeScript, Tailwind CSS |
-| 📱 **Android Engineering** | Kotlin, Jetpack Compose, Hilt, Room, DataStore, Foreground Services, Low-Latency Audio |
-| 🔐 **Networking & Security** | Zero-Config LAN Protocols (mDNS/UDP), Authenticated Encryption (`ChaCha20-Poly1305`, `X25519`, `Ed25519`) |
 
 ---
 
