@@ -39,15 +39,15 @@
     <path d="M17 42V32M27 50V24M37 56V18M47 48V26M57 41V33" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
   </g>
 
-  <!-- Title & Bilingual Subtitle -->
+  <!-- Title & Subtitle -->
   <text x="184" y="114" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">@koko65456</text>
-  <text x="184" y="148" fill="#C4B5FD" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="18" font-weight="600">Application &amp; Systems Developer  •  Android • Desktop • Web</text>
-  <text x="184" y="178" fill="#94A3B8" font-family="Cairo, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="500">Rust  •  Kotlin  •  TypeScript  •  Jetpack Compose  •  Tauri 2  •  PipeWire / WASAPI / CoreAudio</text>
+  <text x="184" y="148" fill="#C4B5FD" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="18" font-weight="600">Cross-Platform Software Developer  •  Android • iOS • Web</text>
+  <text x="184" y="178" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="500">Mobile Apps (Android &amp; iOS)  •  Websites  •  Desktop Apps (Windows • macOS • Linux)</text>
 
   <!-- Right Side Accent Pill -->
   <g transform="translate(918, 86)">
     <rect width="206" height="62" rx="16" fill="#1B1633" stroke="#7C3AED" stroke-width="1.5"/>
     <text x="103" y="29" text-anchor="middle" fill="#A78BFA" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">FLAGSHIP PROJECT</text>
-    <text x="103" y="50" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800">WaveLink v0.1.0</text>
+    <text x="103" y="50" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="800">WaveLink</text>
   </g>
 </svg>
