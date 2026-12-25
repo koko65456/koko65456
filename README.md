@@ -6,7 +6,7 @@
 
 ### Hi, I'm `@koko65456` 👋
 
-**Application & Systems Developer** building fast, local-first, cross-platform software across **Android**, **Linux / Windows / macOS Desktop**, and **Web**.
+**Application & Systems Developer** building fast, local-first, cross-platform software across **Linux / Windows / macOS Desktop**, **Web**, and **Android**.
 
 [![WaveLink Website](https://img.shields.io/badge/🌐_WaveLink_Download_Page-7C3AED?style=for-the-badge)](https://koko65456.github.io/WaveLink/)
 [![Latest Release](https://img.shields.io/github/v/release/koko65456/WaveLink?style=for-the-badge&color=8B5CF6&label=Latest%20Release)](https://github.com/koko65456/WaveLink/releases/latest)
@@ -20,19 +20,20 @@
 
 ### 🎵 [WaveLink](https://github.com/koko65456/WaveLink) — *Your Sound. Everywhere.*
 
-> **Zero-configuration, end-to-end encrypted wireless audio streaming over local Wi-Fi/LAN for Windows, macOS, Linux, and Android — no accounts, no cloud servers, and no manual IP entry.**
+> **Scan a QR code to stream computer audio directly to any Android or iPhone browser over local Wi-Fi — zero phone app needed, zero cloud servers, and zero manual IP entry.**
 
-| Platform | Native Audio Stack | Direct Download |
+| Platform | Audio Stack & Mode | Direct Download |
 | :--- | :--- | :--- |
-| **Android 10+ (API 29+)** | Kotlin • Jetpack Compose • Opus • NSD | [📥 Download APK](https://koko65456.github.io/WaveLink/#card-android) |
-| **Windows 10 & 11 (x64)** | Rust • Tauri 2 • Native WASAPI Loopback | [📥 Download EXE / MSI](https://koko65456.github.io/WaveLink/#card-windows) |
-| **macOS (M1–M4 & Intel)** | Rust • Tauri 2 • CoreAudio • Static `libopus` | [📥 Download DMG](https://koko65456.github.io/WaveLink/#card-macos) |
-| **All Linux Distros (x64)** | Rust • Tauri 2 • Native PipeWire + Virtual Mic | [📥 AppImage / DEB / RPM / tar.gz](https://koko65456.github.io/WaveLink/#card-linux) |
+| **Any Phone (Android & iPhone)** | **Zero App Needed — Scan Desktop QR Code** | [🌐 How It Works](https://koko65456.github.io/WaveLink/#howto) |
+| **Windows 10 & 11 (x64)** | Rust • Tauri 2 • Native WASAPI Loopback + QR Bridge | [📥 Download EXE / MSI](https://koko65456.github.io/WaveLink/#card-windows) |
+| **macOS (M1–M4 & Intel)** | Rust • Tauri 2 • CoreAudio + Static `libopus` + QR Bridge | [📥 Download DMG](https://koko65456.github.io/WaveLink/#card-macos) |
+| **All Linux Distros (x64)** | Rust • Tauri 2 • Native PipeWire + Virtual Mic + QR Bridge | [📥 AppImage / DEB / RPM / tar.gz](https://koko65456.github.io/WaveLink/#card-linux) |
+| **Optional Android Pro App** | Kotlin • Jetpack Compose • Opus • Phone Mic → PC | [📥 Optional APK](https://koko65456.github.io/WaveLink/#card-android) |
 
 **Highlights:**
-- 🔍 **Automatic Zero-Config Discovery (`AutoDiscoveryService`):** mDNS / DNS-SD (`_wavelink._tcp.local.`) with controlled UDP multicast/broadcast fallback.
-- 🔒 **End-to-End LAN Security:** Ephemeral `X25519` ECDH, `Ed25519` device signatures, `HKDF-SHA256`, `ChaCha20-Poly1305` AEAD, 64-packet anti-replay window, and 6-digit pairing verification.
-- 🎚️ **5 Real Streaming Modes:** Desktop Audio → Android, Android Mic → Desktop Virtual Microphone, Android Playback → Desktop, Desktop Mic → Android, and Two-Way Full Duplex.
+- 📱 **Instant QR Phone Listening (Primary):** Embedded LAN WebSocket audio receiver with offline SVG QR code, 128-bit session tokens, 6-digit backup access code, and live Chrome/Safari playback on Android & iOS.
+- 🔒 **End-to-End LAN Security:** Cryptographic QR tokens & per-IP rate limiting for Web Mode; ephemeral `X25519` ECDH, `Ed25519` signatures, `HKDF-SHA256`, and `ChaCha20-Poly1305` AEAD for the Pro Android app.
+- 🎚️ **Full Audio Control:** System Audio or Desktop Mic switching, real-time latency presets, native PipeWire Virtual Microphone on Linux, and live measured diagnostics.
 
 👉 **[Open the Official WaveLink Download Site](https://koko65456.github.io/WaveLink/)**
 
@@ -59,9 +60,9 @@
 
 | Area | Technologies & Craft |
 | :--- | :--- |
-| 📱 **Android Engineering** | Kotlin, Jetpack Compose, Hilt, Room, DataStore, Foreground Services, Low-Latency Audio |
 | 🖥️ **Cross-Platform Desktop** | Rust, Tauri 2, Native Audio Backends (PipeWire, WASAPI, CoreAudio), Automated Multi-OS CI/CD |
-| 🌐 **Web & Interface Design** | React, TypeScript, Tailwind CSS, Responsive Dark/Light UI, Full LTR & RTL Localization |
+| 🌐 **Real-Time Web & Audio** | Embedded LAN HTTP/WebSocket Audio Streaming, Web Audio API, React, TypeScript, Tailwind CSS |
+| 📱 **Android Engineering** | Kotlin, Jetpack Compose, Hilt, Room, DataStore, Foreground Services, Low-Latency Audio |
 | 🔐 **Networking & Security** | Zero-Config LAN Protocols (mDNS/UDP), Authenticated Encryption (`ChaCha20-Poly1305`, `X25519`, `Ed25519`) |
 
 ---
