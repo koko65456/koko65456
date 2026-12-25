@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0B12"/>
+      <stop offset="55%" stop-color="#141128"/>
+      <stop offset="100%" stop-color="#0D0C18"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="iconGrad" x1="0" y1="0" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="22" fill="url(#glow1)"/>
+  <rect width="1200" height="280" rx="22" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="21" stroke="#2D284C" stroke-width="2"/>
+
+  <!-- Subtle Acoustic Waveform -->
+  <path d="M0 215 Q150 175 300 215 T600 215 T900 215 T1200 215" stroke="url(#waveGrad)" stroke-width="2.5" fill="none"/>
+  <path d="M0 232 Q180 262 360 232 T720 232 T1080 232 T1200 232" stroke="url(#waveGrad)" stroke-width="1.5" opacity="0.55" fill="none"/>
+
+  <!-- Waveform Emblem -->
+  <g transform="translate(84, 78)">
+    <rect width="74" height="74" rx="20" fill="url(#iconGrad)"/>
+    <path d="M17 42V32M27 50V24M37 56V18M47 48V26M57 41V33" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & Bilingual Subtitle -->
+  <text x="184" y="114" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">@koko65456</text>
+  <text x="184" y="148" fill="#C4B5FD" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="18" font-weight="600">Application &amp; Systems Developer  •  Android • Desktop • Web</text>
+  <text x="184" y="178" fill="#94A3B8" font-family="Cairo, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="500">Rust  •  Kotlin  •  TypeScript  •  Jetpack Compose  •  Tauri 2  •  PipeWire / WASAPI / CoreAudio</text>
+
+  <!-- Right Side Accent Pill -->
+  <g transform="translate(918, 86)">
+    <rect width="206" height="62" rx="16" fill="#1B1633" stroke="#7C3AED" stroke-width="1.5"/>
+    <text x="103" y="29" text-anchor="middle" fill="#A78BFA" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">FLAGSHIP PROJECT</text>
+    <text x="103" y="50" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800">WaveLink v0.1.0</text>
+  </g>
+</svg>
