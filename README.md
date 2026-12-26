@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./banner.svg" alt="koko65456 — Software Developer Banner" width="100%" />
+  <img src="./banner.svg" alt="akram79k — Software Developer Banner" width="100%" />
 </p>
 
 <div align="center">
 
-### Hi, I'm `@koko65456` 👋
+### Hi, I'm **akram79k** 👋
 
 **Software Developer** specializing in **Android & iOS mobile apps**, **modern websites & web applications**, and **native desktop software for Windows, macOS, and Linux**.
 
