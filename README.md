@@ -8,8 +8,8 @@
 
 **Software Developer** specializing in **Android & iOS mobile apps**, **modern websites & web applications**, and **native desktop software for Windows, macOS, and Linux**.
 
-[![GitHub Followers](https://img.shields.io/github/followers/koko65456?style=for-the-badge&color=111827&logo=github&labelColor=0F172A)](https://github.com/koko65456)
-[![Public Repos](https://img.shields.io/badge/Multi--Platform_Developer-0284C7?style=for-the-badge&logo=devdotto&logoColor=white)](https://github.com/koko65456?tab=repositories)
+[![GitHub Followers](https://img.shields.io/github/followers/akram79k?style=for-the-badge&color=111827&logo=github&labelColor=0F172A)](https://github.com/akram79k)
+[![Public Repos](https://img.shields.io/badge/Multi--Platform_Developer-0284C7?style=for-the-badge&logo=devdotto&logoColor=white)](https://github.com/akram79k?tab=repositories)
 
 </div>
 
@@ -67,6 +67,6 @@
 ## 📊 GitHub Overview
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=koko65456&show_icons=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0&border_color=1E293B&border_radius=14" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=koko65456&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&border_color=1E293B&border_radius=14" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=akram79k&show_icons=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0&border_color=1E293B&border_radius=14" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akram79k&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&border_color=1E293B&border_radius=14" height="165" alt="Top Languages" />
 </p>
